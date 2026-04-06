@@ -1,0 +1,234 @@
+{
+  "survey_title": "Emotional Wellbeing and Mental Resilience Survey",
+  "questions": [
+    {
+      "id": 1,
+      "text": "How often do you feel a sense of joy or happiness during your day?",
+      "options": [
+        {"text": "Very frequently", "score": 0},
+        {"text": "Frequently", "score": 1},
+        {"text": "Occasionally", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Almost never", "score": 4}
+      ]
+    },
+    {
+      "id": 2,
+      "text": "How well are you able to cope when things do not go as planned?",
+      "options": [
+        {"text": "Very well — I adapt quickly", "score": 0},
+        {"text": "Fairly well", "score": 1},
+        {"text": "Somewhat — it takes time", "score": 2},
+        {"text": "Poorly — I struggle significantly", "score": 3},
+        {"text": "Very poorly — I feel unable to cope", "score": 4}
+      ]
+    },
+    {
+      "id": 3,
+      "text": "How often do you feel emotionally drained or burnt out?",
+      "options": [
+        {"text": "Never", "score": 0},
+        {"text": "Rarely", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Often", "score": 3},
+        {"text": "Almost every day", "score": 4}
+      ]
+    },
+    {
+      "id": 4,
+      "text": "How frequently do you experience feelings of worthlessness or low self-worth?",
+      "options": [
+        {"text": "Never", "score": 0},
+        {"text": "Rarely", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Often", "score": 3},
+        {"text": "Constantly", "score": 4}
+      ]
+    },
+    {
+      "id": 5,
+      "text": "How often do you feel motivated to complete your daily tasks and responsibilities?",
+      "options": [
+        {"text": "Always motivated", "score": 0},
+        {"text": "Usually motivated", "score": 1},
+        {"text": "Sometimes motivated", "score": 2},
+        {"text": "Rarely motivated", "score": 3},
+        {"text": "Never motivated", "score": 4}
+      ]
+    },
+    {
+      "id": 6,
+      "text": "How well do you feel connected to your friends, family, or community?",
+      "options": [
+        {"text": "Very connected", "score": 0},
+        {"text": "Fairly connected", "score": 1},
+        {"text": "Somewhat disconnected", "score": 2},
+        {"text": "Mostly isolated", "score": 3},
+        {"text": "Completely isolated", "score": 4}
+      ]
+    },
+    {
+      "id": 7,
+      "text": "How often do you find yourself dwelling on negative thoughts or past mistakes?",
+      "options": [
+        {"text": "Never", "score": 0},
+        {"text": "Rarely", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Often", "score": 3},
+        {"text": "Constantly", "score": 4}
+      ]
+    },
+    {
+      "id": 8,
+      "text": "How confident do you feel about your ability to handle future challenges?",
+      "options": [
+        {"text": "Very confident", "score": 0},
+        {"text": "Fairly confident", "score": 1},
+        {"text": "Neutral", "score": 2},
+        {"text": "Not very confident", "score": 3},
+        {"text": "Not confident at all", "score": 4}
+      ]
+    },
+    {
+      "id": 9,
+      "text": "How often do you feel a sense of purpose or meaning in your life?",
+      "options": [
+        {"text": "Always", "score": 0},
+        {"text": "Often", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Never", "score": 4}
+      ]
+    },
+    {
+      "id": 10,
+      "text": "How frequently do you experience physical symptoms such as fatigue, chest tightness, or loss of appetite linked to your emotional state?",
+      "options": [
+        {"text": "Never", "score": 0},
+        {"text": "Rarely", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Often", "score": 3},
+        {"text": "Almost daily", "score": 4}
+      ]
+    },
+    {
+      "id": 11,
+      "text": "How easily are you able to calm yourself after feeling upset or anxious?",
+      "options": [
+        {"text": "Very easily", "score": 0},
+        {"text": "Fairly easily", "score": 1},
+        {"text": "It takes some effort", "score": 2},
+        {"text": "It is quite difficult", "score": 3},
+        {"text": "I cannot calm down", "score": 4}
+      ]
+    },
+    {
+      "id": 12,
+      "text": "How often do you engage in activities that bring you personal satisfaction or fulfilment?",
+      "options": [
+        {"text": "Daily", "score": 0},
+        {"text": "Several times a week", "score": 1},
+        {"text": "Once a week", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Never", "score": 4}
+      ]
+    },
+    {
+      "id": 13,
+      "text": "How often do you feel overwhelmed by your emotions?",
+      "options": [
+        {"text": "Never", "score": 0},
+        {"text": "Rarely", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Often", "score": 3},
+        {"text": "Almost always", "score": 4}
+      ]
+    },
+    {
+      "id": 14,
+      "text": "How satisfied are you with the quality of your relationships with others?",
+      "options": [
+        {"text": "Very satisfied", "score": 0},
+        {"text": "Satisfied", "score": 1},
+        {"text": "Neutral", "score": 2},
+        {"text": "Dissatisfied", "score": 3},
+        {"text": "Very dissatisfied", "score": 4}
+      ]
+    },
+    {
+      "id": 15,
+      "text": "How often do you feel that your life is going in a positive direction?",
+      "options": [
+        {"text": "Always", "score": 0},
+        {"text": "Often", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Never", "score": 4}
+      ]
+    },
+    {
+      "id": 16,
+      "text": "How often do you feel mentally alert and clear-headed throughout the day?",
+      "options": [
+        {"text": "Always", "score": 0},
+        {"text": "Most of the time", "score": 1},
+        {"text": "About half the time", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Never", "score": 4}
+      ]
+    },
+    {
+      "id": 17,
+      "text": "How often do you experience sudden or unexplained feelings of sadness?",
+      "options": [
+        {"text": "Never", "score": 0},
+        {"text": "Rarely", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Often", "score": 3},
+        {"text": "Very frequently", "score": 4}
+      ]
+    },
+    {
+      "id": 18,
+      "text": "How well do you feel you manage the balance between work/study and personal life?",
+      "options": [
+        {"text": "Very well", "score": 0},
+        {"text": "Fairly well", "score": 1},
+        {"text": "Struggling somewhat", "score": 2},
+        {"text": "Struggling significantly", "score": 3},
+        {"text": "Not managing at all", "score": 4}
+      ]
+    },
+    {
+      "id": 19,
+      "text": "How often do you feel grateful or appreciative for aspects of your life?",
+      "options": [
+        {"text": "Very often", "score": 0},
+        {"text": "Often", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Never", "score": 4}
+      ]
+    },
+    {
+      "id": 20,
+      "text": "How often do you feel that your emotional needs are being met?",
+      "options": [
+        {"text": "Always", "score": 0},
+        {"text": "Often", "score": 1},
+        {"text": "Sometimes", "score": 2},
+        {"text": "Rarely", "score": 3},
+        {"text": "Never", "score": 4}
+      ]
+    }
+  ],
+  "psychological_states": [
+    {"min": 0,  "max": 13, "label": "Excellent Emotional Wellbeing",      "description": "Your emotional wellbeing is outstanding. You demonstrate strong resilience, positive outlook, and healthy coping mechanisms. No intervention required."},
+    {"min": 14, "max": 27, "label": "Good Emotional Wellbeing",           "description": "Your emotional wellbeing is good. You generally cope well with life's challenges. Minor self-care practices such as mindfulness or regular exercise are recommended."},
+    {"min": 28, "max": 41, "label": "Moderate Emotional Wellbeing",       "description": "Your emotional wellbeing is moderate. You may experience occasional difficulties. Engaging in regular social activities and self-care routines is advisable."},
+    {"min": 42, "max": 55, "label": "Below Average Emotional Wellbeing",  "description": "Your emotional wellbeing is below average. You show signs of emotional strain. Speaking with a trusted person or counsellor is recommended."},
+    {"min": 56, "max": 67, "label": "Poor Emotional Wellbeing",           "description": "Your emotional wellbeing is poor. You are experiencing significant emotional difficulties. Professional psychological support is strongly advised."},
+    {"min": 68, "max": 75, "label": "Very Poor Emotional Wellbeing",      "description": "Your emotional wellbeing is very poor. You are under considerable emotional distress. Please seek professional psychological help promptly."},
+    {"min": 76, "max": 80, "label": "Critical Emotional State",           "description": "Your emotional state is critical. Immediate professional psychological or medical assistance is urgently required. Please reach out to a healthcare provider as soon as possible."}
+  ]
+}
